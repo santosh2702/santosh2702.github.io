@@ -1,75 +1,122 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Santosh Kumar · AI &amp; Backend Engineer | NeuraNest</title>
-<meta name="description" content="Santosh Kumar builds backend services, document retrieval systems and websites. Explore selected projects and experience.">
-<link rel="icon" href="sam.ico"><link rel="stylesheet" href="css/portfolio.css"></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="brand" href="#main">NeuraNest<span>.</span></a><nav aria-label="Main navigation"><a href="#works">Projects</a><a href="#trail">Experience</a><a href="#conversations">Conversations</a><a href="#contact">Contact</a><button id="theme" hidden>Light theme</button></nav></div></header>
-<main id="main" class="wrap">
-<section class="hero" id="introduction"><div><p class="label">AI &amp; Backend Engineer</p><h1>Santosh<br>Kumar<span>.</span></h1>
-<p class="intro">I’ve built .NET systems for logistics and telecom teams. Today I build Python APIs and AI tools that help people find answers in documents.</p>
-<div class="actions"><a class="button primary" href="#works">View projects ↓</a><a class="button" href="Santosh_Kumar_AI.pdf" download>Download résumé</a></div></div>
-<figure class="portrait"><img src="images/santosh.webp" alt="Santosh with a yellow scooter beside a mountain lake"><figcaption>Off the clock · Ladakh</figcaption></figure></section>
-<section id="works"><h2>Selected work</h2><article class="feature"><div><p class="label">Document retrieval</p><h3>Document Q&amp;A assistant</h3><p>Upload a PDF, ask a question, and retrieve passages that can support the answer. I built the API in FastAPI and used sentence embeddings and FAISS to search the document.</p><p class="metric"><strong>14 / 15</strong> test questions returned a relevant passage in the top three in my initial offline evaluation.</p><a class="inline" href="https://github.com/santosh2702/production-ai-assistant">View assistant source ↗</a></div>
-<div class="demo"><h4>Try a sample question</h4><p>Explore three saved examples from the project notes.</p>
-<details open><summary>How is a PDF split up?</summary><p>The service uses 150-word chunks with a 30-word overlap.</p><blockquote>Project notes · Chunking<br>Chunk size: 150 words. Overlap: 30 words.</blockquote></details>
-<details><summary>What happened with a larger PDF?</summary><p>The 5,216-word test document produced 44 chunks.</p><blockquote>Project notes · Ingestion test<br>Large PDF: 5,216 words → 44 chunks.</blockquote></details>
-<details><summary>What does Hit@3 measure?</summary><p>A question counts as a hit when at least one of the first three retrieved chunks is relevant.</p><blockquote>Project notes · Retrieval evaluation<br>Hit@k: any relevant chunk in the top k.</blockquote></details></div></article>
-<article class="feature"><div><p class="label">Client delivery</p><h3>RecruitNest</h3><p>The recruiting team needed a website where candidates and employers could find its services. I built the site in React, designed the database and handled the IT setup.</p><p>I switched from hash-based URLs to direct page routes and added deployment rewrites so visitors could open a service page from a shared link.</p><a class="inline" href="https://recruitnestcs.com/">Visit live site ↗</a></div><a class="sitepic" href="https://recruitnestcs.com/" aria-label="Visit the RecruitNest website"><img src="images/recruitnest.webp" alt="RecruitNest homepage" loading="lazy"></a></article>
-<section class="ai-projects" aria-labelledby="ai-title"><h3 id="ai-title">More AI projects</h3><div class="project-grid">
-<article><p class="label">Agent orchestration</p><h4>Multi-Agent Recruitment System</h4><p>I used LangGraph to coordinate sourcing, screening, ranking and interview simulation. Human review checkpoints let a recruiter inspect the workflow before it moves on.</p></article>
-<article><p class="label">Video retrieval</p><h4>TubeChat</h4><p>Ask a question about a YouTube video and jump to the timestamp behind the answer. The app indexes transcripts in ChromaDB and keeps follow-up questions scoped to the selected video.</p><a class="inline" href="https://github.com/santosh2702/youtube-qa-app" aria-label="View TubeChat source on GitHub">View source ↗</a></article>
-<article><p class="label">Browser automation</p><h4>Computer-Use AI Agent</h4><p>A Python agent uses a vision model to interpret a page, chooses its next action and executes it with Playwright. It can adjust its plan when a step fails.</p></article>
-<article><p class="label">Workflow automation</p><h4>AI Workflow Automation Engine</h4><p>I built a Python workflow that breaks a business task into steps, selects tools and passes structured results between steps. It keeps state across the run.</p></article>
-<article><p class="label">Information retrieval</p><h4>Mini Semantic Search Service</h4><p>I embedded text passages into 384-dimensional vectors and indexed them with FAISS. A small evaluation compared how often the relevant passage appeared first or within the top three.</p></article>
-<article><p class="label">Conversational AI</p><h4>FAQ Chatbot</h4><p>I used LangChain and LlamaIndex to retrieve relevant FAQ entries and answer questions from that context, with a fallback for uncovered questions.</p></article>
-<article><p class="label">Predictive ML</p><h4>Bank Customer Churn Prediction</h4><p>I trained models on bank customer records to estimate churn and used a separate notebook to investigate which features influenced predictions.</p><a class="inline" href="https://github.com/santosh2702/Churnn" aria-label="View Bank Customer Churn Prediction source on GitHub">View source ↗</a></article>
-</div></section>
-<details class="archive"><summary>More projects</summary><ul>
-<li><a href="https://github.com/santosh2702/ConsciousApp">ConsciousApp</a> · Mood tracking and dream journaling</li>
-<li><a href="https://github.com/santosh2702/ConnectSphere">ConnectSphere</a> · Skill sharing and matchmaking</li>
-<li><a href="https://github.com/santosh2702/Reality-glitch-detect/tree/main">Reality Glitch Detector</a> · Visual anomaly detection</li>
-<li><a href="https://github.com/santosh2702/Population-simulation">EarthSim</a> · Population simulation</li>
-<li><a href="https://github.com/santosh2702/MovieSeriesWebsite">Movie &amp; Series Website</a> · Film discovery interface</li></ul>
-<h4>Live samples</h4><ul>
-<li><a href="https://hivemind22.netlify.app/">HiveMind</a> · Share dreams and explore their emotional themes.</li>
-<li><a href="https://kisanfasal.netlify.app/">Khet AI — Fasal Ka Doctor</a> · Explore a crop-health demo using plant photos.</li>
-</ul></details></section>
-<section id="trail"><h2>Experience</h2><div class="row"><p class="label">Aug 2025 – Jan 2026</p><div><h3>RecruitNest Consulting</h3><p>Software Engineer · Built the recruiting website and worked on candidate screening workflows using Python and FastAPI.</p></div></div>
-<div class="row"><p class="label">Apr 2021 – Jul 2025</p><div><h3>Infosys · EdgeVerve</h3><p>Senior Systems Engineer · Built C# and .NET services for CMA-CGM logistics automation and OneNZ Oneview telecom CRM. Tuned SQL queries and caching for frequently used workflows.</p></div></div>
+<meta name="description" content="Santosh Kumar, AI and backend engineer in India. Explore document retrieval, AI agents, .NET services, and client delivery at RecruitNest and Infosys.">
+<meta name="theme-color" content="#090b0d">
+<meta property="og:title" content="Santosh Kumar · AI &amp; Backend Engineer">
+<meta property="og:description" content="AI projects, engineering experience and field notes from Santosh Kumar.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="fonts/space.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/main.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="portfolio.css">
+<script>try{if(localStorage.getItem('portfolio-theme')==='light')document.documentElement.className='day'}catch{}</script>
+<script defer src="sculpture.js"></script><script defer src="portfolio.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="library" aria-hidden="true">
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
+<symbol id="hamburger" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.2" y="4.8" width="19.6" height="14.4" rx="3"/><path d="m3 6.8 9 6.5 9-6.5"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.8 1.8 0 0 0 2 2h12a1.8 1.8 0 0 0 2-2v-4"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.57.1.79-.24.79-.55l-.02-2.16c-3.22.7-3.89-1.37-3.89-1.37-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.71 0-1.27.46-2.3 1.19-3.1-.12-.29-.52-1.47.12-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.18-1.18 3.18-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.1 0 4.45-2.7 5.42-5.28 5.7.42.37.79 1.07.79 2.15l-.01 3.19c0 .31.21.65.8.54A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.8h18A1.2 1.2 0 0 1 22.2 3v18a1.2 1.2 0 0 1-1.2 1.2H3A1.2 1.2 0 0 1 1.8 21V3A1.2 1.2 0 0 1 3 1.8ZM6.6 4.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM5 9.5V19h3.2V9.5Zm5 0V19h3.1v-4.7c0-1.3.3-2.4 1.8-2.4s1.6 1.3 1.6 2.5V19h3.1v-5.2c0-2.7-.6-4.6-3.8-4.6-1.5 0-2.5.8-2.9 1.5V9.5Z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2 2h6.1l5.2 7.1L19.5 2H22l-7.6 8.65L22.7 22h-6.2l-5.68-7.8L4 22H1.5l8.15-9.35ZM5.4 3.7h1.9l12 16.6h-1.95Z"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12.5" height="12.5" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+<symbol id="sphere" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.4" ry="9"/><path d="M3 12h18M5 6.5q7 3.5 14 0M5 17.5q7-3.5 14 0"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M2 7q5-5 10 0t10 0M2 12q5-5 10 0t10 0M2 17q5-5 10 0t10 0"/></symbol>
+<symbol id="knot" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="4.5"/><ellipse cx="12" cy="12" rx="10.5" ry="4.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10.5" ry="4.5" transform="rotate(-60 12 12)"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 13 8-13 8Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.8-7.5 12-7.5 12S4.5 15.8 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+</svg>
+<a class="skip" href="#works">Skip to projects</a>
+<header id="bar"><div class="wrap head">
+<a class="brand" aria-label="NeuraNest home" href="#main"><img src="mark.svg" alt="">NeuraNest</a>
+<nav aria-label="Main navigation" id="navigation">
+<a href="#main" aria-current="location">Home</a><a href="#works">Projects</a><a href="#trail">Experience</a><a href="#travel">About</a><a href="#conversations">Writing</a>
+</nav>
+<div class="tools">
+<button class="icon" id="theme" aria-label="Light theme"><svg><use href="#sun"/></svg></button>
+<a href="#contact" class="button talk">Let’s talk<svg><use href="#mail"/></svg></a>
+<button aria-label="Open menu" class="icon" aria-controls="navigation" aria-expanded="false" id="menu"><svg><use href="#hamburger"/></svg></button>
+</div></div></header>
+<main id="main">
+<section id="introduction"><div class="wrap hero">
+<div class="bio">
+<div class="availability"><i></i>Available for work</div>
+<h1>Santosh Kumar<span>.</span></h1>
+<p class="role">AI &amp; Backend Engineer</p>
+<p class="opening">I build APIs and AI systems that help teams search documents, screen candidates and automate repetitive work.</p>
+<div class="actions"><a href="#works" class="button primary"><svg><use href="#layers"/></svg>View projects</a><a href="Santosh_Kumar_AI.pdf" class="button" download><svg><use href="#download"/></svg>Download résumé</a></div>
+<div class="social">
+<a href="https://github.com/santosh2702" aria-label="GitHub" title="GitHub"><svg><use href="#github"/></svg></a>
+<a href="https://linkedin.com/in/santosh-kumar-234823133/" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+<a href="https://x.com/physicsvers" aria-label="X, Physicsvers" title="X"><svg><use href="#x"/></svg></a>
+<a href="mailto:singh.santosh2702@gmail.com" aria-label="Email Santosh" title="Email"><svg><use href="#mail"/></svg></a>
+</div>
+</div>
+<div class="studio">
+<canvas id="field" tabindex="0" role="img" aria-label="Interactive particle sculpture. Drag or use the arrow keys to rotate."></canvas>
+<noscript><img alt="Mint green particle knot" src="images/art.webp"></noscript>
+<div class="fieldbar" role="group" aria-label="Particle animation">
+<button aria-pressed="true" data-shape="0" title="Knot" aria-label="Knot"><svg><use href="#knot"/></svg></button>
+<button aria-pressed="false" data-shape="1" title="Sphere" aria-label="Sphere"><svg><use href="#sphere"/></svg></button>
+<button aria-pressed="false" data-shape="2" title="Wave" aria-label="Wave"><svg><use href="#wave"/></svg></button>
+<button data-animation title="Pause animation" aria-label="Pause animation"><svg><use href="#pause"/></svg></button>
+</div>
+</div></div></section>
+<section class="wrap block" id="works">
+<div class="sectionhead"><h2>Selected work<span>.</span></h2>
+<button id="all" class="quiet" aria-expanded="false" aria-controls="archive"><svg><use href="#grid"/></svg><span>All projects</span></button></div>
+<div class="projects">
+<article><div class="picture violet"></div>
+<div class="projectcopy"><div class="label">Document retrieval</div><h3><button data-case="0" aria-haspopup="dialog" aria-controls="case">Document Q&amp;A<svg aria-hidden="true"><use href="#plus"/></svg></button></h3><p>A PDF search API that surfaces the passages behind an answer. In my first test, the top three results included a relevant passage for 14 of 15 questions.</p><div class="tags"><span>FastAPI</span><span>FAISS</span><span>Python</span></div></div></article>
+<article id="activity"><div class="picture blue"></div>
+<div class="projectcopy"><div class="label">Interactive web app</div><h3><button data-case="1" aria-haspopup="dialog" aria-controls="case">AgentVerse<svg aria-hidden="true"><use href="#plus"/></svg></button></h3><p>A map for exploring AI agents and frameworks. Search by capability, compare tools and open a profile without leaving the map.</p><div class="tags"><span>React</span><span>Canvas</span><span>Vite</span></div></div></article>
+<article><div class="picture orange"></div>
+<div class="projectcopy"><div class="label">Agent orchestration</div><h3><button data-case="2" aria-haspopup="dialog" aria-controls="case">Recruitment agents<svg aria-hidden="true"><use href="#plus"/></svg></button></h3><p>A multi-agent hiring workflow with review points where a recruiter can inspect the shortlist before the next step.</p><div class="tags"><span>LangGraph</span><span>LangChain</span><span>FastAPI</span></div></div></article>
+</div>
+<div class="archiveToggle"><button class="button" id="more" aria-expanded="false" aria-controls="archive">More projects<svg><use href="#chev"/></svg></button></div>
+<div id="archive" hidden><div class="sectionhead"><h3>Project archive</h3><div id="filters" role="group" aria-label="Filter more projects"></div></div><div id="rows"></div></div>
 </section>
-<section id="travel" aria-labelledby="travel-title"><h2 id="travel-title">Away from the keyboard</h2>
-<div class="project-grid">
-<article><h3>Ladakh</h3><p>I covered over 1,000 km by bike in Ladakh. Khardung La is the highest place I’ve been.</p></article>
-<article><h3>Rudranath</h3><p>I trekked about 46 km over 55 hours, reaching Pitradhar along the way. At one point, it hailed for about an hour.</p></article>
-<article><h3>Kheerganga</h3><p>I also trekked to Kheerganga in Himachal Pradesh’s Parvati Valley.</p></article>
+<section class="wrap block" id="trail">
+<div class="sectionhead"><h2>Experience<span>.</span></h2><a class="quiet" href="Santosh_Kumar_AI.pdf" download><svg><use href="#download"/></svg>Résumé</a></div>
+<div class="jobs">
+<article><div class="period">Aug 2025 – Jan 2026</div><div><h3>RecruitNest Consulting</h3><div class="position">Software Engineer</div><p>I built the recruiting website, designed its database and set up the IT infrastructure. I also worked on Python and FastAPI workflows for screening candidates.</p><button class="inline" data-case="3" aria-haspopup="dialog" aria-controls="case">RecruitNest case study</button></div></article>
+<article><div class="period">Apr 2021 – Jul 2025</div><div><h3>Infosys · EdgeVerve</h3><div class="position">Senior Systems Engineer</div><p>I built C# and .NET services for CMA-CGM’s logistics automation and OneNZ’s Oneview CRM. I traced production issues through API calls and SQL queries, tuned caching and supported releases in Azure DevOps.</p><div class="tags"><span>C#</span><span>.NET Core</span><span>SQL</span><span>Azure DevOps</span></div></div></article>
 </div></section>
-<section id="activity"><h2>Recently shipped</h2><a class="inline" href="https://agentverse-indol.vercel.app/">AgentVerse ↗</a><p>An interactive map for exploring AI agents.</p></section>
-<section id="conversations" aria-labelledby="conversation-title">
-<h2 id="conversation-title">Conversations on X</h2>
-<div class="project-grid">
-<article><p class="label">Engineering · 8 Dec 2026</p>
-<h3>How do you become a forward deployed engineer?</h3>
-<p>A reader asked how to get into the role. My reply covered five areas I’m practising, from backend design and deployment to understanding the customer’s problem.</p>
-<a class="inline" href="https://x.com/Physicsvers/status/2130300956441276843" aria-label="Read the forward deployed engineering conversation on X">Read the conversation ↗</a></article>
-<article><p class="label">Physics · 7 Dec 2026</p>
-<h3>Which came first, physics or maths?</h3>
-<p>I asked which people discovered first. One reader pointed out that we learn how things move from birth. That led us to a follow-up. When does noticing a pattern become mathematical thinking?</p>
-<a class="inline" href="https://x.com/Physicsvers/status/2129944261626155138" aria-label="Read the physics and maths conversation on X">Read the conversation ↗</a></article>
+<section class="wrap block about" id="travel">
+<figure><img loading="lazy" src="images/santosh.webp" alt="Santosh with a yellow scooter beside a mountain lake in Ladakh" width="600" height="800"><figcaption><svg><use href="#pin"/></svg>Ladakh, India</figcaption></figure>
+<div><h2>About me<span>.</span></h2>
+<p>I’m Santosh, a software engineer based in India. My first few years were spent building backend services for shipping and telecom teams. Now I work on document search and AI agents.</p>
+<p>I’m interested in forward deployed engineering because I like working directly with the people who use the software. I want to see where their work slows down, build a fix and find out whether it helped.</p>
+<h3>Away from the keyboard</h3>
+<p>Over the past seven years, I’ve hiked Himalayan trails.</p>
 </div></section>
-<footer id="contact"><h2>Get in touch</h2><p>For AI backend and forward deployed engineering opportunities.</p><a class="inline" href="mailto:singh.santosh2702@gmail.com">singh.santosh2702@gmail.com</a>
-<div class="social"><a href="https://github.com/santosh2702">GitHub</a><a href="https://linkedin.com/in/santosh-kumar-234823133/">LinkedIn</a><a href="https://x.com/physicsvers">X</a><a href="https://kaggle.com/santoshd3/">Kaggle</a><a href="https://leetcode.com/u/santdex/">LeetCode</a><a href="https://freecodecamp.org/sam2702">freeCodeCamp</a><a href="https://medium.com/@singh.santosh2702">Medium</a></div></footer></main>
-<script>
-const theme = document.querySelector('#theme');
-function applyTheme(light) {
-  document.body.classList.toggle('light', light);
-  theme.textContent = light ? 'Dark theme' : 'Light theme';
-}
-try { applyTheme(localStorage.getItem('portfolio-theme') === 'light'); } catch {}
-theme.hidden = false;
-theme.addEventListener('click', () => {
-  const light = !document.body.classList.contains('light');
-  applyTheme(light);
-  try { localStorage.setItem('portfolio-theme', light ? 'light' : 'dark'); } catch {}
-});
-</script></body></html>
+<section class="wrap block" id="conversations">
+<div class="sectionhead"><h2>Writing &amp; conversations<span>.</span></h2><a class="quiet" href="https://x.com/physicsvers"><svg><use href="#x"/></svg>@physicsvers</a></div>
+<div class="posts">
+<a href="https://x.com/Physicsvers/status/2130300956441276843"><div class="label">Engineering &nbsp; / &nbsp; 8 Dec 2026</div><h3>How do you become a forward deployed engineer?</h3><p>Five areas I’m practising, from backend design and deployment to understanding a customer’s problem.</p><span>Read on X</span></a>
+<a href="https://x.com/Physicsvers/status/2129944261626155138"><div class="label">Physics &nbsp; / &nbsp; 7 Dec 2026</div><h3>Which came first, physics or maths?</h3><p>We notice how things move long before we learn equations. When does spotting a pattern become mathematical thinking?</p><span>Read on X</span></a>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="availability"><i></i>Available for work</div>
+<h2>Let’s talk<span>.</span></h2><p>I’m open to AI, backend and forward deployed engineering roles.</p>
+<div class="email"><a href="mailto:singh.santosh2702@gmail.com">singh.santosh2702@gmail.com</a><button id="copy" class="icon" aria-label="Copy email address" title="Copy email address"><svg><use href="#copyIcon"/></svg></button><span id="status" role="status"></span></div>
+<div class="foot"><a class="brand" href="#main"><img alt="" src="mark.svg">NeuraNest</a>
+<div class="links"><a href="https://github.com/santosh2702">GitHub</a><a href="https://linkedin.com/in/santosh-kumar-234823133/">LinkedIn</a><a href="https://x.com/physicsvers">X</a><a href="https://kaggle.com/santoshd3/">Kaggle</a><a href="https://leetcode.com/u/santdex/">LeetCode</a><a href="https://freecodecamp.org/sam2702">freeCodeCamp</a><a href="https://medium.com/@singh.santosh2702">Medium</a></div>
+</div>
+</div></footer>
+<dialog id="case" aria-labelledby="casename"><div class="dialogbar"><span class="label">Project notes</span><button class="icon" aria-label="Close project" id="dismiss"><svg><use href="#close"/></svg></button></div><div id="study"></div></dialog>
+</body></html>
